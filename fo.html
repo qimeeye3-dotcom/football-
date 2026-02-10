@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="so">
+<head>
+    <meta charset="UTF-8">
+    <title>Football-Tickets-Crushit</title>
+    <style>
+        body { font-family: sans-serif; max-width: 500px; margin: 50px auto; background: #000000; color: #fff; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); color: #000; }
+        input, select { width: 95%; padding: 10px; margin: 10px 0; border: 1px solid #2800f2; border-radius: 4px; }
+        button { font-weight: 900; font-size: 17px; display: block; margin: 10px auto; width: 100%; padding: 15px; background: #2800f2; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        .error { color: red; font-size: 14px; display: none; text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { background: #eef2ff;margin: 8px 0; padding: 12px; display: flex; justify-content: space-between; align-items: center; border-radius: 4px; }
+        .total-box { background: #e3f2fd; padding: 15px; text-align: center; border-radius: 8px; margin-top: 20px; font-weight: bold; border: 1px solid #2800f2; }
+        h2 { text-align: center; color: #3307f7; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2>Ticket Stadium</h2>
+    <p id="error-msg" class="error">Fadlan buuxi macluumaadka tigidhka!</p>
+    
+    <input type="text" id="match-name" placeholder="Ciyaarta ( Real vs Barca)">
+    
+    <select id="seat-quality">
+        <option value="" disabled selected>Qaybta Garoonka (Quality)</option>
+        <option value="50">High (VIP Box - $50)</option>
+        <option value="15">Low (General Stand - $15)</option>
+    </select>
+
+    <input type="number" id="ticket-qty" placeholder="Tirada Tigidhada">
+    
+    <button onclick="bookTicket()">Iibso Tigidhka</button>
+
+    <h3>Tigidhada La Iibsaday</h3>
+    <ul id="ticket-list"></ul>
+    
+    <div class="total-box">
+        Wadarta Guud: $<span id="total-price">0.00</span>
+    </div>
+</div>
+
+<script src="fo.js"></script>
+</body>
+</html>
